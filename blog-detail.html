@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>تفاصيل المقال | شركة نقل عفش الكويت</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #00c2cb;
+            --secondary: #7000ff;
+            --bg-light: #f8f9fa;
+            --text-dark: #1a1a1a;
+            --glass: rgba(255, 255, 255, 0.8);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { background: #ffffff; color: #444; line-height: 1.8; overflow-x: hidden; }
+
+        /* Header Style */
+        header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: var(--glass); backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(0,0,0,0.05); padding: 15px 0;
+        }
+        .nav-container {
+            width: 90%; max-width: 1200px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .back-link {
+            text-decoration: none; color: var(--text-dark); font-weight: 900;
+            display: flex; align-items: center; gap: 10px; transition: 0.3s;
+        }
+        .back-link:hover { color: var(--primary); transform: translateX(5px); }
+
+        /* Hero Section */
+        .article-hero {
+            height: 60vh; width: 100%; position: relative; margin-top: 70px;
+            display: flex; align-items: center; justify-content: center; overflow: hidden;
+        }
+        .hero-img {
+            position: absolute; width: 100%; height: 100%; object-fit: cover;
+            filter: brightness(0.4); transform: scale(1.1); transition: 10s linear;
+        }
+        .hero-content {
+            position: relative; z-index: 10; text-align: center; color: #fff; padding: 20px;
+        }
+        .hero-content h1 { font-size: 3rem; font-weight: 900; line-height: 1.2; max-width: 900px; }
+
+        /* Content Container */
+        .main-wrapper {
+            max-width: 900px; margin: -80px auto 100px; background: #fff;
+            padding: 60px; border-radius: 50px; position: relative; z-index: 20;
+            box-shadow: 0 40px 100px rgba(0,0,0,0.05);
+        }
+
+        .meta-info {
+            display: flex; gap: 20px; color: #999; font-weight: 700;
+            margin-bottom: 40px; border-bottom: 1px solid #eee; padding-bottom: 20px;
+        }
+
+        /* Typography */
+        .article-body h2 { color: var(--text-dark); margin: 40px 0 20px; font-size: 1.8rem; }
+        .article-body p { margin-bottom: 25px; font-size: 1.15rem; text-align: justify; }
+        .article-body ul { margin-bottom: 30px; list-style: none; padding-right: 20px; }
+        .article-body ul li { position: relative; margin-bottom: 15px; padding-right: 25px; }
+        .article-body ul li::before {
+            content: '\f00c'; font-family: 'Font Awesome 5 Free'; font-weight: 900;
+            position: absolute; right: 0; color: var(--primary);
+        }
+
+        /* Highlight Box */
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(0, 194, 203, 0.05), rgba(112, 0, 255, 0.05));
+            padding: 30px; border-right: 5px solid var(--primary); border-radius: 15px; margin: 40px 0;
+        }
+
+        /* Footer Action */
+        .call-action {
+            margin-top: 60px; text-align: center; background: #f8f9fa;
+            padding: 40px; border-radius: 30px;
+        }
+        .btn-call-large {
+            display: inline-block; background: var(--primary); color: #fff;
+            padding: 15px 40px; border-radius: 50px; text-decoration: none;
+            font-weight: 900; font-size: 1.2rem; margin-top: 20px; transition: 0.3s;
+        }
+        .btn-call-large:hover { background: var(--text-dark); transform: scale(1.05); }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 1.8rem; }
+            .main-wrapper { padding: 30px 20px; margin-top: -50px; border-radius: 30px; width: 95%; }
+            .article-body p { font-size: 1.05rem; }
+            .nav-container { padding: 0 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="back-link">
+                <i class="fas fa-arrow-right"></i> الرئيسية
+            </a>
+            <div class="logo-text" style="font-weight: 900; color: var(--primary);">نقل عفش الكويت</div>
+        </div>
+    </header>
+
+    <section class="article-hero">
+        <img id="article-img" class="hero-img" src="" alt="">
+        <div class="hero-content">
+            <h1 id="article-title">جاري تحميل المحتوى...</h1>
+        </div>
+    </section>
+
+    <main class="main-wrapper">
+        <div class="meta-info">
+            <span><i class="far fa-calendar-alt"></i> <span id="article-date"></span></span>
+            <span><i class="far fa-user"></i> فريق العمل</span>
+            <span><i class="far fa-clock"></i> 5 دقائق قراءة</span>
+        </div>
+
+        <div class="article-body" id="article-content">
+        </div>
+
+        <div class="call-action">
+            <h3>هل تحتاج للمساعدة في نقل أثاثك؟</h3>
+            <p>فريقنا جاهز للرد على استفساراتك على مدار الساعة في جميع مناطق الكويت.</p>
+            <a href="tel:67622820" class="btn-call-large"><i class="fas fa-phone-alt"></i> اتصل بنا: 67622820</a>
+        </div>
+    </main>
+
+    <script>
+        const blogData = {
+            "1": {
+                title: "كيف تختار أفضل شركة نقل عفش بالكويت؟",
+                date: "24 يوليو 2026",
+                img: "images/about1.png",
+                content: `
+                    <p>يعتبر قرار الانتقال إلى منزل جديد من أصعب المهام التي تواجه العائلات في الكويت، وأهم خطوة في هذه العملية هي اختيار <strong>أفضل شركة نقل عفش</strong> تضمن لك الأمان والسرعة. في هذا الدليل، سنكشف لك المعايير التي تجعل شركتنا تتصدر محركات البحث.</p>
+                    
+                    <h2>المعايير الأساسية للاختيار</h2>
+                    <p>لا تكتفِ بالبحث عن "نقل عفش رخيص"، بل ابحث عن الجودة. الشركات المحترفة يجب أن تمتلك التراخيص اللازمة والعمالة المدربة. نحن نعتمد على كوادر فنية متخصصة في فك وتركيب الأثاث العالمي مثل ايكيا وميداس.</p>
+                    
+                    <ul>
+                        <li>السمعة الطيبة وتقييمات العملاء السابقين في الكويت.</li>
+                        <li>توافر أسطول سيارات نقل عفش مغلقة ومبطنة.</li>
+                        <li>استخدام أدوات فك وتركيب حديثة تمنع تلف الأخشاب.</li>
+                        <li>تقديم ضمان حقيقي ضد الخدوش أو الكسور أثناء النقل.</li>
+                    </ul>
+
+                    <div class="highlight-box">
+                        تذكر دائماً أن جودة التغليف هي خط الدفاع الأول عن أثاثك الثمين، لذا تأكد من جودة الكراتين والمواد المستخدمة.
+                    </div>
+
+                    <h2>لماذا تختار خدماتنا في نقل الأثاث؟</h2>
+                    <p>نحن نوفر لك تغطية شاملة لجميع مناطق الكويت (حولي، الفروانية، الأحمدي، الجهراء). نتميز بالسرعة والدقة والالتزام التام بالمواعيد، مع تقديم باقات أسعار تنافسية تناسب كافة الميزانيات.</p>
+                `
+            },
+            "2": {
+                title: "أسرار التغليف الصحيح للقطع القابلة للكسر",
+                date: "22 يوليو 2026",
+                img: "images/about2.png",
+                content: `
+                    <p>حماية الزجاج والتحف والنجفات هي التحدي الأكبر في أي عملية <strong>نقل أثاث</strong>. التغليف الصحيح ليس مجرد وضع الأشياء في صناديق، بل هو تقنية نتقنها لحماية ذكرياتك وأغراضك الثمينة.</p>
+                    
+                    <h2>أفضل مواد التغليف في 2026</h2>
+                    <p>نحن نستخدم مواد تغليف مستوردة خصيصاً لضمان أقصى درجات الحماية. من أهم هذه المواد:</p>
+                    <ul>
+                        <li><strong>نايلون الفقاعات (Bubble Wrap):</strong> نستخدمه كطبقة أولى لامتصاص الصدمات.</li>
+                        <li><strong>الكرتون المقوى ذو الطبقات المزدوجة:</strong> لحماية الحواف والقطع الثقيلة.</li>
+                        <li><strong>النايلون الحراري (Stretch Film):</strong> لمنع وصول الأتربة والرطوبة للأقمشة.</li>
+                    </ul>
+
+                    <h2>خطوات تغليف الزجاج والمرايا</h2>
+                    <p>نبدأ بتغطية السطح الزجاجي بالكامل بورق مقوى، ثم نغلفه بفقاعات الهواء، وأخيراً نضعه في صناديق خشبية مخصصة إذا كانت القطعة كبيرة جداً، مما يضمن وصولها للمنزل الجديد كما لو كانت خارجة من المصنع الآن.</p>
+
+                    <div class="highlight-box">
+                        نصيحة الخبراء: لا تضع القطع الثقيلة فوق الصناديق التي تحتوي على زجاج أو سيراميك، واكتب دائماً "قابل للكسر" بوضوح على الصندوق.
+                    </div>
+                `
+            },
+            "3": {
+                title: "متى تحتاج لاستخدام ونش الرفع الهيدروليكي؟",
+                date: "20 يوليو 2026",
+                img: "images/serv5.png",
+                content: `
+                    <p>مع تطور العمران في الكويت وزيادة الأبراج الشاهقة، أصبح استخدام <strong>ونش رفع الأثاث</strong> ضرورة لا غنى عنها. الونش ليس مجرد وسيلة رفع، بل هو الحل الأضمن للحفاظ على الأثاث الضخم من الاحتكاك في المداخل الضيقة.</p>
+                    
+                    <h2>مميزات استخدام ونش الرفع</h2>
+                    <p>يوفر الونش الهيدروليكي حماية تصل إلى 100% للأثاث، حيث يتم رفع القطع من النوافذ أو الشرفات مباشرة إلى الشقة دون المرور بالسلالم الضيقة التي قد تسبب خدوشاً لا يمكن إصلاحها.</p>
+                    <ul>
+                        <li>توفير الوقت: عملية الرفع بالونش أسرع بـ 5 أضعاف من النقل التقليدي.</li>
+                        <li>حماية جدران وسلالم المبنى من التجريح الناتج عن نقل الأثاث الثقيل.</li>
+                        <li>القدرة على الوصول للطوابق الشاهقة (حتى الطابق الـ 25) بكل سهولة.</li>
+                    </ul>
+
+                    <div class="highlight-box">
+                        جميع أوناشنا تخضع لصيانة دورية صارمة ويتم تشغيلها بواسطة فنيين مرخصين لضمان أعلى مستويات الأمان أثناء عملية الرفع.
+                    </div>
+
+                    <h2>التكلفة مقابل القيمة</h2>
+                    <p>قد يعتقد البعض أن تكلفة الونش مرتفعة، ولكن عند مقارنتها بحماية الأثاث الغالي من التلف وتوفير مجهود عدد كبير من العمال، ستجد أن الونش هو الخيار الأكثر توفيراً وذكاءً في عام 2026.</p>
+                `
+            }
+        };
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const id = urlParams.get('id');
+
+        if (blogData[id]) {
+            document.getElementById('article-title').innerText = blogData[id].title;
+            document.getElementById('article-img').src = blogData[id].img;
+            document.getElementById('article-date').innerText = blogData[id].date;
+            document.getElementById('article-content').innerHTML = blogData[id].content;
+            document.title = blogData[id].title + " | نقل عفش الكويت";
+        } else {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>
