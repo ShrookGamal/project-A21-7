@@ -1228,3 +1228,93 @@ body {
         padding: 25px 15px !important;
     }
 }
+@media (max-width: 768px) {
+    .hero-actions {
+        flex-direction: column !important;
+        width: 100%;
+        gap: 12px !important;
+    }
+
+    .main-btn-neon, .glass-btn-alt {
+        width: 100% !important;
+        padding: 12px 20px !important;
+        font-size: 0.9rem !important;
+        justify-content: center !important;
+    }
+
+    .about-modern {
+        padding: 60px 0 !important;
+    }
+
+    .about-main-layout {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+
+    .info-card {
+        padding: 20px !important;
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: 15px !important;
+    }
+
+    .card-icon {
+        margin: 0 auto !important;
+        width: 50px !important;
+        height: 50px !important;
+        font-size: 1.3rem !important;
+    }
+
+    .info-card h3 {
+        font-size: 1.1rem !important;
+    }
+
+    .info-card p {
+        font-size: 0.85rem !important;
+        line-height: 1.6 !important;
+    }
+
+    .visual-stack {
+        display: none !important;
+    }
+
+    .minimal-stats-bar {
+        flex-direction: column !important;
+        gap: 25px !important;
+        padding: 25px !important;
+        margin-top: 40px !important;
+    }
+
+    .unit-num {
+        font-size: 1.7rem !important;
+    }
+
+    .unit-txt {
+        font-size: 0.75rem !important;
+    }
+
+    .hero-content h1 {
+        font-size: 1.4rem !important;
+    }
+
+    .main-wrapper {
+        padding: 25px 15px !important;
+        margin-top: -40px !important;
+        border-radius: 25px !important;
+    }
+
+    .article-body h2 {
+        font-size: 1.25rem !important;
+        margin: 25px 0 15px !important;
+    }
+
+    .article-body p {
+        font-size: 0.95rem !important;
+        line-height: 1.7 !important;
+    }
+
+    .highlight-box {
+        padding: 15px !important;
+        font-size: 0.9rem !important;
+    }
+}
