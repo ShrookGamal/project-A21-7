@@ -1318,3 +1318,54 @@ body {
         font-size: 0.9rem !important;
     }
 }
+.filter-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #555;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: #00f2ff;
+    color: #000;
+    border-color: #00f2ff;
+    box-shadow: 0 10px 20px rgba(0, 242, 255, 0.2);
+}
+
+.gallery-item video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-label {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.8rem;
+    pointer-events: none;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gallery-item[style*="display: none"] {
+    display: none !important;
+}
